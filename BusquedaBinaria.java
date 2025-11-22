@@ -5,8 +5,19 @@ public class BusquedaBinaria {
 
         while(inicio <= fin){
             int medio = (inicio + fin)/2;
+
+            if (arreglo[medio] == numeroBuscado){
+                return medio;
+            }
+
+            if (numeroBuscado < arreglo[medio]){
+                fin = medio - 1;
+            } else {
+                inicio = medio + 1;
+            }
         }
     }
+        return -1;
 
     
 }
